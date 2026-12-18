@@ -2,7 +2,7 @@
 
 Live Fantasy Premier League dashboard built with Next.js and TypeScript.
 Searchable player list, fixtures, live gameweek top scorers with
-60-second polling, My Team view, and classic league standings —
+60-second polling, My Team view, and classic league standings,
 all from the official FPL API.
 
 **Live:** https://fpl-live-xi.vercel.app
